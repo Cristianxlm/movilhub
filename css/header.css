@@ -1,0 +1,71 @@
+/* Estilos para el Header tipo Apple */
+.apple-header {
+    background-color: #1d1d1f; /* Fondo oscuro casi negro como Apple */
+    padding: 0; /* Quitamos el padding global para controlar mejor el de los ítems */
+    position: relative; /* Para posibles submenús */
+    z-index: 1000; /* Aseguramos que esté por encima de otros elementos */
+}
+
+.header-container {
+    width: 100%; /* El header de Apple es full width */
+    max-width: 1024px; /* O un ancho máximo similar al de Apple */
+    margin: 0 auto; /* Centrar el contenido */
+    padding: 0 22px; /* Padding horizontal */
+    box-sizing: border-box; /* Para incluir padding en el ancho */
+}
+
+.apple-nav ul {
+    display: flex;
+    justify-content: space-between; /* Espacia los ítems uniformemente */
+    align-items: center;
+    height: 44px; /* Altura del header de Apple */
+    margin: 0; /* Quitar margen por defecto de ul */
+    padding: 0; /* Quitar padding por defecto de ul */
+}
+
+.apple-nav ul li {
+    list-style: none; /* Eliminar viñetas */
+    margin: 0;
+}
+
+.apple-nav ul li a {
+    color: #f5f5f7; /* Color de texto blanco/gris claro */
+    font-size: 12px; /* Tamaño de fuente más pequeño */
+    font-weight: 400; /* Peso de fuente normal */
+    padding: 0 8px; /* Espaciado entre elementos */
+    display: flex; /* Para centrar iconos */
+    align-items: center;
+    height: 44px; /* Asegura que el área clickeable sea toda la altura del header */
+    text-decoration: none;
+    transition: color 0.3s ease; /* Transición suave al pasar el ratón */
+}
+
+.apple-nav ul li a:hover {
+    color: #c7c7c7; /* Color de texto al pasar el ratón */
+}
+
+/* Estilos específicos para los iconos */
+.nav-icon {
+    height: 16px; /* Ajusta el tamaño de los iconos */
+    width: auto;
+    display: block; /* Para evitar espacio extra de línea */
+}
+
+.apple-logo {
+    height: 100px; /* El logo de Apple es un poco más grande */
+     /* Un poco más tenue */
+    
+}
+
+.apple-logo:hover {
+    opacity: 1; /* Al pasar el ratón, se vuelve completamente visible */
+}
+
+.search-icon, .cart-icon {
+    height: 18px; /* Iconos de lupa y carrito ligeramente más grandes */
+}
+
+/* Opcional: Para ocultar la barra de desplazamiento horizontal si hay muchos ítems */
+body {
+    overflow-x: hidden;
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELUHUB - Samsung Galaxy S25 5G</title>
+    <link rel="stylesheet" href="../css/inicio.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/product_detail.css"> <!-- Nuevo CSS para esta página -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dark-theme"> <!-- Agregamos una clase para el tema oscuro -->
+    <!-- Header (se cargará con JS) -->
+    <div id="header-placeholder"></div>
+
+    <main class="product-detail-main">
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <div class="thumbnail-nav">
+                    <img src="../img/Products/samsung-s25-blue-thumb.jpg" alt="Thumbnail azul" class="thumbnail active">
+                    <img src="../img/Products/samsung-s25-silver-thumb.jpg" alt="Thumbnail plateado" class="thumbnail">
+                    <img src="../img/Products/samsung-s25-black-thumb.jpg" alt="Thumbnail negro" class="thumbnail">
+                    <img src="../img/Products/samsung-s25-green-thumb.jpg" alt="Thumbnail verde" class="thumbnail">
+                </div>
+                <div class="main-image-display">
+                    <img src="../img/Products/samsung-s25-blue-main.jpg" alt="Samsung Galaxy S25 5G Azul" class="main-product-image">
+                    <div class="plus-icon">+</div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <p class="breadcrumbs">NUESTRA COLECCIÓN CELULARES SAMSUNG</p>
+                <h1 class="product-title">Samsung Galaxy S25 5G 128GB Nuevo + Estuche Original Obsequio</h1>
+                <div class="price-block">
+                    <span class="old-price">$4.199.990,00</span>
+                    <span class="current-price">$2.949.990,00</span>
+                </div>
+                <p class="tax-info">Impuesto incluido. Los gastos de envío se calculan en la pantalla de pagos.</p>
+
+                <div class="color-selection">
+                    <h4>COLOR</h4>
+                    <div class="color-options">
+                        <button class="color-btn active">AZUL HIELO</button>
+                        <button class="color-btn">AZUL NAVAL</button>
+                        <button class="color-btn">PLATEADO</button>
+                        <button class="color-btn">MENTA</button>
+                    </div>
+                </div>
+
+                <div class="shipping-info">
+                    <i class="fas fa-truck"></i>
+                    <span>Envío para toda Colombia.</span>
+                </div>
+
+                <div class="actions">
+                    <button class="action-btn secondary">Añadir a comparar</button>
+                    <button class="action-btn primary" id="addToCartBtn">Agregar al carrito</button>
+                </div>
+
+                <div class="payment-methods">
+                    <p>Pago seguro con</p>
+                    <div class="payment-icons">
+                        <img src="../img/payment_icons/mastercard.png" alt="Mastercard">
+                        <img src="../img/payment_icons/visa.png" alt="Visa">
+                        <img src="../img/payment_icons/amex.png" alt="American Express">
+                        <img src="../img/payment_icons/diners.png" alt="Diners Club">
+                        <img src="../img/payment_icons/discover.png" alt="Discover">
+                    </div>
+                </div>
+
+                <div class="accordion-section">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h4>DESCRIPCIÓN</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>El Samsung Galaxy S25 5G combina un diseño elegante con la última tecnología. Disfruta de su potente procesador, cámara de alta resolución y una batería que te acompañará todo el día. Incluye un estuche original como obsequio.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h4>INFORMACIÓN DE ENVÍO</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Envío gratuito a nivel nacional. Tiempo de entrega estimado: 3-5 días hábiles. Para más detalles, consulta nuestra política de envíos.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <h4>HACER UNA PREGUNTA</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>¿Tienes dudas? Contáctanos a través de nuestro chat en vivo o envía un correo electrónico a soporte@celuhub.com. Nuestro equipo te responderá lo antes posible.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (se cargará con JS) -->
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/load_components.js"></script> <!-- Nuevo JS para cargar header/footer -->
+    <script>
+        // Script para la galería de imágenes
+        document.addEventListener('DOMContentLoaded', () => {
+            const thumbnails = document.querySelectorAll('.thumbnail-nav .thumbnail');
+            const mainImage = document.querySelector('.main-product-image');
+            const colorButtons = document.querySelectorAll('.color-btn');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', () => {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    thumb.classList.add('active');
+                    mainImage.src = thumb.src.replace('-thumb', '-main'); // Asume que la imagen principal tiene '-main'
+                });
+            });
+
+            colorButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    colorButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    // Aquí podrías cambiar la imagen principal según el color
+                    // Por simplicidad, este ejemplo no lo implementa automáticamente
+                    // Necesitarías mapear cada color a una imagen principal
+                });
+            });
+
+            // Script para los acordeones
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const item = header.closest('.accordion-item');
+                    const content = item.querySelector('.accordion-content');
+                    const icon = header.querySelector('.fa-chevron-down');
+
+                    item.classList.toggle('active');
+                    if (item.classList.contains('active')) {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        icon.style.transform = "rotate(180deg)";
+                    } else {
+                        content.style.maxHeight = "0";
+                        icon.style.transform = "rotate(0deg)";
+                    }
+                });
+            });
+
+            // Redirigir al checkout al hacer clic en "Agregar al carrito"
+            document.getElementById('addToCartBtn').addEventListener('click', () => {
+                window.location.href = 'checkout.html'; // Redirige a la página de checkout
+            });
+        });
+    </script>
+
+    <script src="../js/router.js"></script>
+    <script src="../js/load_components.js"></script>
+</body>
+</html>

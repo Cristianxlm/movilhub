@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELUHUB - Tu Tienda de Celulares</title>
+    <!-- Enlace al CSS general de la página, por ahora usaremos este para el body y hero -->
+    <link rel="stylesheet" href="../css/inicio.css">
+    <!-- Enlace al CSS específico del Header -->
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="../img/faviconlogo.ico">
+
+</head>
+<body>
+    <!-- Nuevo Header Estilo Apple -->
+    <header class="apple-header">
+        <div class="container header-container">
+            <nav class="apple-nav">
+                <ul>
+                    <li><a href="index.html"><img src="../img/logo-removebg-preview.png" alt="Apple Logo" class="nav-icon apple-logo"></a></li>
+                    <li><a href="iphones.html">Iphone</a></li>
+                    <li><a href="samsung.html">Samsung</a></li>
+                    <li><a href="#">Xiaomi</a></li>
+                    <li><a href="#">Poco</a></li>
+                    <li><a href="#">Infinix</a></li>
+                    <li><a href="#">Motorola</a></li>
+                    <li><a href="#">Honor</a></li>
+                    <li><a href="#">Oppo</a></li>
+                    <li><a href="#">ZTE</a></li>
+                    <li><a href="#">Tecno</a></li>
+                    <li><a href="#">Accesorios</a></li>
+                    <li><a href="#"><img src="../img/lupa.png" alt="Buscar" class="nav-icon search-icon"></a></li>
+                     <li><a href="#"><img src="../img/carrito.png" alt="Carrito" class="nav-icon cart-icon"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <h2>Tecnología de Vanguardia a tu Alcance</h2>
+            <p>Descubre los últimos modelos de celulares al mejor precio.</p>
+            <a href="#" class="btn">Ver Catálogo</a>
+        </div>
+    </section>
+
+     <section class="products-overview">
+        <div class="container main-content-container"> <!-- Usamos la clase renombrada -->
+            <h2>Nuestros Productos Destacados</h2>
+            <div class="product-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <img src="../img/Products/iphone13.png" alt="Celular X" class="product-image">
+                    <h3>Iphone 13</h3>
+                    <p>Potente rendimiento y cámara de alta resolución.</p>
+                    <span class="price">$2.150.000</span>
+                    <a href="#" class="btn-add-cart">Añadir al Carrito</a>
+                </div>
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <img src="../img/Products/galaxys25.jpg" alt="Celular Y" class="product-image">
+                    <h3>Samsung S25 </h3>
+                    <p>Diseño elegante y batería de larga duración.</p>
+                    <span class="price">$3.050.000</span>
+                    <a href="#" class="btn-add-cart">Añadir al Carrito</a>
+                </div>
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <img src="../img/Products/note14.jpeg" alt="Celular Z" class="product-image">
+                    <h3>Note 14 Pro+ 5G</h3>
+                    <p>Compacto y accesible, ideal para el día a día.</p>
+                    <span class="price">$1.450.000</span>
+                    <a href="#" class="btn-add-cart">Añadir al Carrito</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-grid-container">
+            <!-- Columna 1: Logo + descripción -->
+            <div class="footer-column branding-column">
+                <img src="../img/logo-removebg-preview.png" alt="Logo Celuhub" class="footer-logo">
+                <p>Tu destino número uno para la última tecnología móvil. Conoce las mejores ofertas y los modelos más innovadores.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Navegación Rápida -->
+            <div class="footer-column nav-column">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#">Tienda</a></li>
+                    <li><a href="#">Nuestras Marcas</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Información de Contacto -->
+            <div class="footer-column contact-column">
+                <h4>Contáctanos</h4>
+                <p><i class="fas fa-phone-alt icon-margin"></i> <a href="tel:+573001234567">+57 300 123 4567</a></p>
+                <p><i class="fas fa-envelope icon-margin"></i> <a href="mailto:contacto@celuhub.com">Movilhub@gmail.com</a></p>
+                <p><i class="fas fa-map-marker-alt icon-margin"></i> <span>Calle Falsa 123, Bogotá, Colombia</span></p>
+                <p><i class="far fa-clock icon-margin"></i> Lunes a Viernes: 9am - 6pm</p>
+            </div>
+
+            <!-- Columna 4: Suscríbete al Newsletter (Opcional, pero muy común) -->
+            <div class="footer-column newsletter-column">
+                <h4>Recibe Novedades</h4>
+                <p>Sé el primero en enterarte de ofertas y nuevos lanzamientos.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico para newsletter">
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> <strong>CELUHUB</strong>. Todos los derechos reservados. <a href="#">Política de Privacidad</a> | <a href="#">Términos de Servicio</a></p>
+        </div>
+    </footer>
+
+   <script>
+        // Script para actualizar el año automáticamente en el footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+
+    <script src="../js/router.js"></script>
+
+</body>
+</html>
